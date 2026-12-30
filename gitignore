@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local-only configuration (never commit real credentials)
+# config.example.json is the committed template; the board copy is yours.
+config.local.json
+config.json
+
+# Mounted card contents copied during development
+/sd/
